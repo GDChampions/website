@@ -31,10 +31,12 @@ const fieldLabels: Record<OptionKey, string> = {
     startingMargin: "Starting margin",
     marginIncrement: "Margin increment",
     maxMargin: "Max margin",
+    percentDiffPer100RR: "MCP Per 100RR",
+    mcpMax: "MCP Max"
 };
 
 const unrankedFields: OptionKey[] = ["matchSize", "difficultyMin", "difficultyMax"];
-const rankedFields: OptionKey[] = ["matchSize", "startingMargin", "marginIncrement", "maxMargin"];
+const rankedFields: OptionKey[] = ["matchSize", "startingMargin", "marginIncrement", "maxMargin", "percentDiffPer100RR", "mcpMax"];
 
 function errorMessage(error: unknown) {
     return error instanceof Error ? error.message : "An unexpected error occurred.";
@@ -246,6 +248,9 @@ export default function Queues() {
                                 </p>
                                 <p>
                                     The margin starts at the starting margin and grows by the margin increment every 5 seconds a player waits, up to the max margin.
+                                </p>
+                                <p>
+                                    MCP stands for "Matchmaking Compensation Percentage." It's the compensation in ranked rating for being in unbalanced lobbies.
                                 </p>
                             </div>
 

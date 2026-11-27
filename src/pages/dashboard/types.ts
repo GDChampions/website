@@ -35,6 +35,8 @@ export type QueueOptions = {
     startingMargin?: number;
     marginIncrement?: number;
     maxMargin?: number;
+    percentDiffPer100RR?: number;
+    mcpMax?: number;
 };
 
 export type AllowedMod = {
