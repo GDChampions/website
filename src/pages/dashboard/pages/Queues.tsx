@@ -39,7 +39,7 @@ const fieldLabels: Record<OptionKey, string> = {
 };
 
 const unrankedFields: OptionKey[] = ["matchSize", "difficultyMin", "difficultyMax"];
-const rankedFields: OptionKey[] = ["matchSize", "startingMargin", "marginIncrement", "maxMargin", "percentDiffPer100RR", "mcpMax"];
+const rankedFields: OptionKey[] = ["matchSize", "startingMargin", "marginIncrement", "maxMargin", "baseRRPerComparison", "eloCurveFloor", "eloCurveK", "eloCurveMidpoint", "finalMultiplier"];
 
 function errorMessage(error: unknown) {
     return error instanceof Error ? error.message : "An unexpected error occurred.";
