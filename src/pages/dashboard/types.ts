@@ -35,8 +35,11 @@ export type QueueOptions = {
     startingMargin?: number;
     marginIncrement?: number;
     maxMargin?: number;
-    percentDiffPer100RR?: number;
-    mcpMax?: number;
+    baseRRPerComparison?: number;
+    eloCurveFloor?: number;
+    eloCurveK?: number;
+    eloCurveMidpoint?: number;
+    finalMultiplier?: number;
 };
 
 export type AllowedMod = {
