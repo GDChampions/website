@@ -31,8 +31,11 @@ const fieldLabels: Record<OptionKey, string> = {
     startingMargin: "Starting margin",
     marginIncrement: "Margin increment",
     maxMargin: "Max margin",
-    percentDiffPer100RR: "MCP Per 100RR",
-    mcpMax: "MCP Max"
+    baseRRPerComparison: "Base RR per comparison",
+    eloCurveFloor: "ELO curve floor",
+    eloCurveK: "ELO curve K",
+    eloCurveMidpoint: "ELO curve midpoint",
+    finalMultiplier: "Final multiplier"
 };
 
 const unrankedFields: OptionKey[] = ["matchSize", "difficultyMin", "difficultyMax"];
